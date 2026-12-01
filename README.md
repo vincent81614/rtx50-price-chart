@@ -5,6 +5,8 @@
 
 **線上版：<https://vincent81614.github.io/rtx50-price-chart/>**
 
+同一份資料來源的桌上型記憶體（DDR5／DDR4／DDR3）價格走勢：<https://vincent81614.github.io/ram-price-chart/>（[GitHub](https://github.com/vincent81614/ram-price-chart)）
+
 | 檔案 | 內容 |
 |---|---|
 | `index.html` | 完整獨立網頁，資料已內嵌，雙擊即可開啟 |
