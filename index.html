@@ -244,6 +244,74 @@ if (location.hostname === 'vincent81614.github.io') {
   document.head.appendChild(gc);
 }
 </script>
+<!--seo:ld-->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://vincent81614.github.io/rtx50-price-chart/#webpage",
+   "url": "https://vincent81614.github.io/rtx50-price-chart/",
+   "name": "RTX 50 價格走勢",
+   "description": "RTX 50 系列顯卡在原價屋的掛牌價走勢，對照 NVIDIA 台灣建議售價。只計入買得到的掛牌，分單買與含搭機兩種計價，每週更新。",
+   "inLanguage": "zh-Hant-TW",
+   "dateModified": "2026-12-16",
+   "mainEntity": {
+    "@id": "https://vincent81614.github.io/rtx50-price-chart/#dataset"
+   }
+  },
+  {
+   "@type": "Dataset",
+   "@id": "https://vincent81614.github.io/rtx50-price-chart/#dataset",
+   "url": "https://vincent81614.github.io/rtx50-price-chart/",
+   "name": "RTX 50 價格走勢",
+   "description": "RTX 50 系列顯卡在原價屋的掛牌價走勢，對照 NVIDIA 台灣建議售價。只計入買得到的掛牌，分單買與含搭機兩種計價，每週更新。",
+   "inLanguage": "zh-Hant-TW",
+   "keywords": [
+    "顯示卡價格",
+    "原價屋",
+    "NVIDIA",
+    "GeForce RTX 50",
+    "建議售價",
+    "RTX 5050",
+    "RTX 5060",
+    "RTX 5060 Ti 8G",
+    "RTX 5060 Ti 16G",
+    "RTX 5070",
+    "RTX 5070 Ti",
+    "RTX 5080",
+    "RTX 5090"
+   ],
+   "dateModified": "2026-12-16",
+   "temporalCoverage": "2025-02-02/2026-12-16",
+   "spatialCoverage": {
+    "@type": "Place",
+    "name": "台灣"
+   },
+   "isAccessibleForFree": true,
+   "creator": {
+    "@type": "Person",
+    "name": "vincent81614",
+    "url": "https://github.com/vincent81614"
+   },
+   "distribution": [
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://vincent81614.github.io/rtx50-price-chart/prices.json"
+    },
+    {
+     "@type": "DataDownload",
+     "encodingFormat": "application/json",
+     "contentUrl": "https://vincent81614.github.io/rtx50-price-chart/skus.json"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!--/seo:ld-->
 </head>
 <body>
 <div class="wrap">
@@ -278,7 +346,37 @@ if (location.hostname === 'vincent81614.github.io') {
     <div class="rows" id="rows"></div>
   </section>
 
-  <footer class="foot">
+  <!--seo:summary-->
+<style>
+.seo{margin-top:34px}
+.seo h2{margin:0 0 8px;font-size:12px;font-weight:500;color:var(--mute);letter-spacing:.06em}
+.seo table{width:100%;max-width:640px;border-collapse:collapse;font-size:12.5px}
+.seo th,.seo td{padding:7px 0 7px 12px;border-bottom:1px solid var(--grid);text-align:right;vertical-align:baseline}
+.seo th:first-child,.seo td:first-child{padding-left:0;text-align:left;white-space:nowrap}
+.seo thead th{font-weight:500;font-size:11px;color:var(--mute)}
+.seo tbody th{font-family:var(--fd);font-weight:700}
+.seo td{font-family:var(--fd);font-weight:700;font-variant-numeric:tabular-nums}
+.seo td small{font-family:var(--fb);font-weight:400;font-size:11px;color:var(--mute);white-space:nowrap}
+.seo td.ref{font-weight:400;color:var(--ink2)}
+</style>
+<section class="seo">
+  <h2>2026-12-16 原價屋最新掛牌價</h2>
+  <table>
+    <thead><tr><th scope="col">型號</th><th scope="col">單買最低價</th><th scope="col">含搭機最低價</th><th scope="col">NVIDIA 台灣建議售價</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">RTX 5050</th><td>$13,590</td><td>$13,590</td><td class="ref">$8,590</td></tr>
+      <tr><th scope="row">RTX 5060</th><td>$16,590</td><td>$16,590</td><td class="ref">$10,990</td></tr>
+      <tr><th scope="row">RTX 5060 Ti 8G</th><td>$19,488</td><td>$19,488</td><td class="ref">$13,790</td></tr>
+      <tr><th scope="row">RTX 5060 Ti 16G</th><td>$25,590</td><td>$25,590</td><td class="ref">$15,590</td></tr>
+      <tr><th scope="row">RTX 5070</th><td>$29,500</td><td>$29,500</td><td class="ref">$19,990</td></tr>
+      <tr><th scope="row">RTX 5070 Ti</th><td>$52,990</td><td>$47,990</td><td class="ref">$26,990</td></tr>
+      <tr><th scope="row">RTX 5080</th><td><small>只剩限搭機</small></td><td>$60,888</td><td class="ref">$35,990</td></tr>
+      <tr><th scope="row">RTX 5090</th><td><small>只剩限搭機</small></td><td>$219,990</td><td class="ref">$71,990</td></tr>
+    </tbody>
+  </table>
+</section>
+<!--/seo:summary-->
+<footer class="foot">
     <span class="key"><i></i>單買</span>
     <span class="key"><i class="dash"></i>限搭機</span>
     <span class="key"><i class="box"></i>最低–最高</span>
