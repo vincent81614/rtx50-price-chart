@@ -25,7 +25,7 @@
 <style>
 :root{
   color-scheme:light;
-  --page:#f6f3ec; --raise:#fffdf8; --ink:#15140f; --ink2:#55524a; --mute:#8b877c;
+  --page:#f6f3ec; --raise:#fffdf8; --ink:#15140f; --ink2:#55524a; --mute:#6b675d;
   --grid:#e4dfd2; --axis:#c9c3b3; --hair:rgba(21,20,15,.13); --wash:rgba(21,20,15,.05);
   --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4; --s6:#008300; --s7:#6250d6; --s8:#e34948;
   --fd:"Bricolage Grotesque","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;
@@ -110,8 +110,8 @@ button.chip:hover{background:var(--wash);border-style:solid}
 .col.none .b{height:16px;background:none;border:1.5px dashed var(--axis);border-bottom:0;animation:none}
 .col.none .pct{color:var(--mute)}
 .col .n{height:21px;margin-top:6px;font-family:var(--fd);font-weight:700;font-size:13px;white-space:nowrap}
-.col .n em{font-style:normal;font-weight:500;font-size:10px;color:var(--mute);margin-left:2px}
-.col .p{height:14px;font-family:var(--fm);font-size:10px;color:var(--mute);white-space:nowrap}
+.col .n em{font-style:normal;font-weight:500;font-size:11px;color:var(--mute);margin-left:2px}
+.col .p{height:15px;font-family:var(--fm);font-size:11px;color:var(--mute);white-space:nowrap}
 .col:hover .b{filter:brightness(1.08) saturate(1.15)}
 .ladder.pick .col:not(.on){opacity:.32}
 .ladder.pick .col:not(.on):hover{opacity:.8}
@@ -230,7 +230,7 @@ button.chip:hover{background:var(--wash);border-style:solid}
   .row{grid-template-columns:10px minmax(0,1fr) 64px auto}
   .foot .src{margin-left:0}
 }
-@media (max-width:520px){ .col .n{font-size:10.5px;letter-spacing:-.03em} .col .pct{font-size:10.5px} .filters{margin-left:0} .col .p{display:none} .ladder::after{bottom:25px} .col .n em{display:block;margin:-3px 0 0} .col .n{height:auto;min-height:21px;line-height:1.2;text-align:center} }
+@media (max-width:520px){ .col .n{font-size:10.5px;letter-spacing:-.03em} .col .pct{font-size:10.5px} .filters{margin-left:0} .col .p{display:none} .ladder::after{bottom:25px} .col .n em{display:block;margin:-4.2px 0 0} .col .n{height:auto;min-height:21px;line-height:1.2;text-align:center} }
 @media print{ *{print-color-adjust:exact;-webkit-print-color-adjust:exact;animation:none!important} body{background-image:none} }
 @media (prefers-reduced-motion:reduce){ *{animation:none!important;transition:none!important} }
 </style>
